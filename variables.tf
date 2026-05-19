@@ -1,31 +1,39 @@
 variable "aws_region" {
-  type = string
+  description = "aws region"
+  type        = string
 }
 
 variable "bucket_name" {
-  type = string
+  description = "name of bucket"
+  type        = string
 }
 
 variable "iam_group" {
-  type = string
+  description = "iam group name"
+  type        = string
 }
 
 variable "policy_name" {
-  type = string
+  description = "name of the policy"
+  type        = string
 }
 
 variable "permissions" {
-  type = list(string)
+  description = "permissions specified"
+  type        = list(string)
 }
 
 variable "iam_role" {
-  type = string
+  description = "role name"
+  type        = string
 }
 
 variable "iam_instance_profile" {
-  type = string
+  description = "instance profile of iam"
+  type        = string
 }
 
 variable "tag_name" {
-  type = string
+  description = "name of the tag"
+  type        = string
 }
